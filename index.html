@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · GreenCity</title>
+  <link rel="icon" type="image/png" sizes="256x256" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="shade" data-action="menu"></div>
+  <aside>
+    <div class="brandRow">
+      <a href="#dashboard" class="brand"><img src="logo.png" width="54" height="54" alt="">GreenCity</a>
+      <button class="icon collapse" aria-label="Collapse navigation" data-icon="left" data-action="menu"></button>
+    </div>
+    <button class="search sideSearch" data-action="search"><span data-icon="search"></span>Search records<kbd>Ctrl K</kbd></button>
+    <nav aria-label="Main navigation"></nav>
+    <div class="spacer"></div>
+    <img class="city" src="city.svg" alt="">
+    <button class="workspace" data-action="workspace" id="spaceButton"></button>
+    <button class="profile" aria-label="Admin account and workspace" data-action="workspace"><span class="avatar">MA</span><span>Municipal Admin<small id="workspaceLabel"></small></span><i data-icon="down"></i></button>
+  </aside>
+  <div class="shell">
+    <button class="icon expand" aria-label="Expand navigation" data-action="menu" data-icon="menu"></button>
+    <header>
+      <button class="icon" data-action="menu" aria-label="Toggle navigation" data-icon="menu"></button>
+      <a class="mobileBrand" href="#dashboard"><img src="logo.png" alt="" width="42" height="42">GreenCity</a>
+      <span class="divider"></span>
+      <button class="search" aria-label="Search records or areas" data-action="search"><span data-icon="search"></span><span>Search records or areas...</span><kbd>Ctrl K</kbd></button>
+      <div class="spacer"></div>
+      <button class="icon" id="alerts" data-action="alerts" aria-label="Pending pickups" data-icon="bell"></button>
+      <span class="divider"></span>
+      <button class="profile" aria-label="Admin account and workspace" data-action="workspace"><span class="avatar">MA</span></button>
+    </header>
+    <div class="printBrand brand"><img src="logo.png" alt="" width="44" height="44">GreenCity</div>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

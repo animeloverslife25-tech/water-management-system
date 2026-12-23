@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 220">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10162b"/><stop offset="1" stop-color="#26536a"/></linearGradient>
+  <pattern id="win" width="9" height="12" patternUnits="userSpaceOnUse"><rect width="4" height="7" fill="#8aece6" opacity=".75"/></pattern>
+  <pattern id="slat" width="8" height="6" patternUnits="userSpaceOnUse"><path d="M0 2h8" stroke="#a0b7ff" stroke-width="2" opacity=".65"/></pattern>
+  <g id="tree">
+    <path d="M0 0C-25 0 -10 -54 0 -54C11 -54 24 0 0 0" fill="currentColor"/>
+    <path d="M0 12V-38M0-11L-7-21M0-19L6-26" fill="none" stroke="#095665" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="turbine" fill="#82ccd5">
+    <path d="M-1 0h2l1.4 85h-4.8z"/>
+    <path id="blade" d="M0 0Q-4-3 -2-17L0-40Q1-41 2-22L2-6Z"/>
+    <use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/>
+    <circle r="3" fill="#559d8d"/>
+  </g>
+  <g id="bush"><circle r="11"/><circle cx="12" cy="1" r="8"/><circle cx="-14" cy="4" r="10"/></g>
+</defs>
+<rect width="244" height="220" fill="url(#sky)"/>
+<g fill="#b3dcff"><circle cx="36" cy="33" r="1"/><circle cx="126" cy="20" r="1.2"/><circle cx="74" cy="57" r="1.5"/><circle cx="142" cy="47" r="1"/><circle cx="196" cy="26" r="1.2"/><circle cx="19" cy="73" r="1.3"/><circle cx="218" cy="74" r="1.5"/></g>
+<circle cx="171" cy="58" r="29" fill="#45ffe4" opacity=".08"/>
+<circle cx="171" cy="58" r="21" fill="#45ffe4" opacity=".13"/>
+<circle cx="171" cy="58" r="16" fill="#b0f7eb"/>
+<g fill="none" stroke="#76c2cd" stroke-width="1.4" stroke-linecap="round"><path d="M97 50q5 -2 8 3q1 -5 6 -6M117 39q4 -1 6 3q2 -5 7 -5M81 34q4 0 6 4q2 -4 6 -4"/></g>
+<path d="M5 61h36q-2 -7 -11 -6q-6 -13 -16 1q-6 0 -9 5M179 57h61q-4 -9 -15 -8q-13 -24 -27 2q-14 -2 -19 6" fill="#354b75"/>
+<path d="M0 131Q48 83 85 109Q131 91 164 105Q214 67 244 96V202H0" fill="#263861"/>
+<path d="M0 93h24v24h8v-11h39V90h12v10h19v50H0M145 140V86h17v-8h13v39h20V99h28V82h21v90" fill="#305181"/>
+<use href="#turbine" transform="translate(48 78) rotate(0)"/><use href="#turbine" transform="translate(205 94) scale(.69)"/>
+<path d="M91 140V76l19-9v73M144 144V94h21v50" fill="#3e7c93"/>
+<path d="M95 140V80l12-5v65M148 144V97h15v47" fill="url(#slat)"/>
+<path d="M114 144V58h16v-5h5v5h5v86M60 146v-44h24v44" fill="#406891"/>
+<path d="M117 144V63h19v81M63 146v-41h18v41" fill="url(#win)"/>
+<path d="M103 150v-48h23v48M170 150v-38h13v38" fill="#255571"/>
+<path d="M106 150v-46h18v46M172 150v-36h9v36" fill="url(#win)"/>
+<path d="M0 148Q52 122 114 138T244 125V202H0" fill="#195460"/>
+<g fill="#287870"><use href="#bush" x="13" y="145"/><use href="#bush" x="62" y="151"/><use href="#bush" x="142" y="148"/><use href="#bush" x="186" y="142"/></g>
+<path d="M0 130Q61 138 117 154T244 143V220H0" fill="#0a595b"/>
+<path d="M0 157Q50 177 121 155T244 139V220H0" fill="#157970"/>
+<use href="#tree" color="#0b9978" x="26" y="150"/><use href="#tree" color="#2db68b" transform="translate(44 154) scale(.66)"/>
+<use href="#tree" color="#16a687" transform="translate(223 147) scale(1.12)"/><use href="#tree" color="#42c29e" transform="translate(202 150) scale(.73)"/>
+<path d="M-5 190Q16 161 109 171T250 157" fill="none" stroke="#8bb2ba" stroke-width="16"/>
+<g transform="translate(75 129)">
+ <rect x="5" y="32" width="76" height="8" rx="3" fill="#091c31"/>
+ <path d="M5 35L0 17L7 4H55V35" fill="#098774"/>
+ <rect x="11" y="4" width="45" height="30" rx="3" fill="#0cd598"/>
+ <path d="M58 35V12H74L84 25V37H77Q70 26 64 37Z" fill="#fafdf5"/>
+ <path d="M62 15H73L80 25H62" fill="#45988f"/>
+ <path d="M62 28h5" stroke="#295c53" stroke-width="1.6"/>
+ <circle cx="18" cy="39" r="7" fill="#091c31"/><circle cx="70" cy="39" r="7" fill="#091c31"/>
+ <circle cx="18" cy="39" r="3" fill="#caddd7"/><circle cx="70" cy="39" r="3" fill="#caddd7"/>
+ <g transform="translate(33 19)" fill="white"><path id="arrow" d="M-7-5L-4-10H1L4-5L6-6L4-1L-2-2L0-3L-3-8L-5-4Z"/><use href="#arrow" transform="rotate(120)"/><use href="#arrow" transform="rotate(240)"/></g>
+</g>
+<path d="M0 183Q80 176 132 196Q190 169 244 168V220H0" fill="#12505a"/>
+<g fill="#076566"><use href="#bush" x="6" y="182"/><use href="#bush" x="37" y="195"/><use href="#bush" x="204" y="191"/><use href="#bush" x="235" y="178"/></g>
+<path d="M0 194Q63 201 115 210Q202 188 244 194V220H0" fill="#103b4d"/>
+<g fill="#102339"><use href="#bush" x="10" y="208"/><use href="#bush" x="48" y="220"/><use href="#bush" x="222" y="210"/><use href="#bush" x="187" y="220"/></g>
+</svg>
