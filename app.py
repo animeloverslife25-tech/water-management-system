@@ -62,7 +62,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.command == "GET" and name in STATIC:
             if name == "index.html" and not admin.signed_in(token):
                 name = "login.html"
-            return self.send((ROOT / "static" / name).read_bytes(), STATIC[name])
+            return self.send((ROOT / name).read_bytes(), STATIC[name])
         if self.command == "POST":
             origin = ("https://" if host == PUBLIC_HOST else "http://") + host
             if (self.headers.get("Origin", origin) != origin
